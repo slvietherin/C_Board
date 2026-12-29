@@ -16,7 +16,7 @@
 
 #### 使用说明
 
-使用dji robomaster C型开发板
+使用DJI robomaster C型开发板
 
 
 
