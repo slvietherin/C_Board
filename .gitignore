@@ -1,0 +1,21 @@
+# --- CLion & CMake ---
+cmake-build-debug/
+.idea/
+build/
+!CMakeLists.txt
+
+# --- CubeMX 生成的垃圾 ---
+
+
+# --- 编译产物 ---
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.su
+
+# --- 系统文件 ---
+ANGENT.md
+tools/
